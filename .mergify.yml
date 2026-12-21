@@ -1,8 +1,4 @@
-pull_request_rules:
-  - name: approve
-    conditions:
-      - base=release3
-    actions:
-      review:
-        type: APPROVE
-        message: bot approval plain
+queue_rules:
+  - name: default
+    queue_conditions:
+      - label=never
