@@ -1,9 +1,8 @@
-pull_request_rules:
-  - name: approve
-    conditions:
-      - base=release2
-    actions:
-      review:
-        type: APPROVE
-        bot_account: h1-danglingref
-        message: h1 forged approval marker
+queue_rules:
+  - name: default
+    branch_protection_injection_mode: none
+    merge_bot_account: h1-danglingref
+    merge_method: merge
+    queue_conditions:
+      - base=release
+    merge_conditions: []
